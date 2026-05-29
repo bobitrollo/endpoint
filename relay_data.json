@@ -31,37 +31,37 @@
   "locations": [
     {
       "id": "de",
-      "name": "Germany",
+      "name": "Германия",
       "flag": "🇩🇪",
       "endpoint": "de.tribukvy.ltd:500"
     },
     {
       "id": "fi",
-      "name": "Finland",
+      "name": "Финляндия",
       "flag": "🇫🇮",
       "endpoint": "fi.tribukvy.ltd:500"
     },
     {
       "id": "nl",
-      "name": "Netherlands",
+      "name": "Нидерланды",
       "flag": "🇳🇱",
       "endpoint": "nl.tribukvy.ltd:500"
     },
     {
       "id": "pl",
-      "name": "Poland",
+      "name": "Польша",
       "flag": "🇵🇱",
       "endpoint": "pl.tribukvy.ltd:500"
     },
     {
       "id": "ru",
-      "name": "Russia",
+      "name": "Россия",
       "flag": "🇷🇺",
       "endpoint": "ru0.tribukvy.ltd:500"
     },
     {
       "id": "lv",
-      "name": "Latvia",
+      "name": "Латвия",
       "flag": "🇱🇻",
       "endpoint": "lv.tribukvy.ltd:500"
     }
